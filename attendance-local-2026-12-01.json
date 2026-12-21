@@ -1,0 +1,434 @@
+{
+  "format": 1,
+  "revision": 9,
+  "school": "専門学校ニホン国際ITカレッジ",
+  "students": [
+    {
+      "id": "90f2cc8f-741f-42ae-bd85-4033a97cb2ff",
+      "number": "24127",
+      "name": "saroj roshantha",
+      "kana": "サロジ　ロシャンタ",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "c64f2e0e-98f2-4a33-93bb-9add42e62009",
+          "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+          "start": "2026-12-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "2f2bde58-0962-49e1-b66a-ce3e2aa7d8f8",
+          "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+          "start": "2026-12-01",
+          "end": ""
+        },
+        {
+          "id": "d4d9d5dd-b936-40b6-8492-ffcec5866337",
+          "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+          "start": "2026-12-01",
+          "end": ""
+        },
+        {
+          "id": "642a5544-9853-4a54-b353-4f445c32c0b2",
+          "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+          "start": "2026-12-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "ddc6d944-b70d-4f1c-ada4-374ec99a5cc1",
+      "number": "24112",
+      "name": "chathurika",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "c13bfe18-d422-4b68-854d-9f98dadee7c9",
+          "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+          "start": "2026-12-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "d9cb2339-5305-4c8f-9020-144395485429",
+          "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+          "start": "2026-12-01",
+          "end": ""
+        },
+        {
+          "id": "9fc8e120-76bb-42ad-9e6e-c1ab0e8d60c6",
+          "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+          "start": "2026-12-01",
+          "end": ""
+        },
+        {
+          "id": "44d19982-2d22-4ee2-9ac3-66a0cb5d2bc8",
+          "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+          "start": "2026-12-01",
+          "end": ""
+        }
+      ]
+    },
+    {
+      "id": "d1ce4fb5-18bd-4aa5-9590-db1521233a26",
+      "number": "24111",
+      "name": "tasika",
+      "kana": "",
+      "status": "在籍",
+      "periods": [
+        {
+          "id": "a417d43f-1196-4297-bfdc-e3528708296d",
+          "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ],
+      "enrollments": [
+        {
+          "id": "517f838e-6933-4c8c-82cb-b3b9b8f1dc3f",
+          "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "796065f1-0058-45b2-8a49-8414ad869576",
+          "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+          "start": "2026-04-01",
+          "end": ""
+        },
+        {
+          "id": "4595a2e1-3e43-4642-af02-badf54d78b4f",
+          "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+          "start": "2026-04-01",
+          "end": ""
+        }
+      ]
+    }
+  ],
+  "classes": [
+    {
+      "id": "44ab795e-f15d-479d-a254-e225fe1d7045",
+      "name": "3-1 pm",
+      "year": "2026"
+    },
+    {
+      "id": "9494ef10-41d8-4f12-97ca-f04d60d80a42",
+      "name": "saroj roshantha",
+      "year": "2026"
+    },
+    {
+      "id": "a12ecaef-5c80-4d0d-8893-8773df505f91",
+      "name": "テスト",
+      "year": "2026"
+    }
+  ],
+  "subjects": [
+    {
+      "id": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+      "code": "abc123",
+      "name": "シスタム開発",
+      "start": "2026-12-01",
+      "end": "2026-12-01"
+    },
+    {
+      "id": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+      "code": "abcd1234",
+      "name": "テスト",
+      "start": "2026-12-01",
+      "end": "2026-12-01"
+    },
+    {
+      "id": "34758508-201a-4d95-9f20-8ea82141f80c",
+      "code": "1234ab",
+      "name": "word",
+      "start": "2026-12-01",
+      "end": ""
+    }
+  ],
+  "lessons": [],
+  "attendance": {},
+  "holidays": [],
+  "users": [
+    {
+      "id": "admin",
+      "login": "admin",
+      "name": "管理者（確認用）",
+      "role": "admin",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "office",
+      "login": "office",
+      "name": "教務（確認用）",
+      "role": "office",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    },
+    {
+      "id": "teacher",
+      "login": "teacher",
+      "name": "教員（確認用）",
+      "role": "teacher",
+      "active": true,
+      "classes": [],
+      "mustChange": false
+    }
+  ],
+  "audit": [
+    {
+      "id": "520aaa85-540e-4a3f-9757-4d4ec372e729",
+      "time": "2026-12-01T07:02:45.530Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "44ab795e-f15d-479d-a254-e225fe1d7045",
+      "before": null,
+      "after": {
+        "id": "44ab795e-f15d-479d-a254-e225fe1d7045",
+        "name": "3-1 pm",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "ae91a938-de07-47ef-8393-068ef9a23501",
+      "time": "2026-12-01T07:03:05.358Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "9494ef10-41d8-4f12-97ca-f04d60d80a42",
+      "before": null,
+      "after": {
+        "id": "9494ef10-41d8-4f12-97ca-f04d60d80a42",
+        "name": "saroj roshantha",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "e204ebed-b26f-4a5a-aa22-009be968119c",
+      "time": "2026-12-01T07:03:33.608Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ classes",
+      "target": "a12ecaef-5c80-4d0d-8893-8773df505f91",
+      "before": null,
+      "after": {
+        "id": "a12ecaef-5c80-4d0d-8893-8773df505f91",
+        "name": "テスト",
+        "year": "2026"
+      },
+      "reason": ""
+    },
+    {
+      "id": "95fe0eeb-98cb-4310-8f18-f7742c3c8edf",
+      "time": "2026-12-01T07:05:31.033Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+      "before": null,
+      "after": {
+        "id": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+        "code": "abc123",
+        "name": "シスタム開発",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "reason": ""
+    },
+    {
+      "id": "2e6c9399-4aa2-437f-b62e-251d8eadf62d",
+      "time": "2026-12-01T07:06:28.726Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+      "before": null,
+      "after": {
+        "id": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+        "code": "abcd1234",
+        "name": "テスト",
+        "start": "2026-12-01",
+        "end": "2026-12-01"
+      },
+      "reason": ""
+    },
+    {
+      "id": "f3073aca-1fbe-43b4-a2a4-3c077be9ca2b",
+      "time": "2026-12-01T07:08:57.391Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ subjects",
+      "target": "34758508-201a-4d95-9f20-8ea82141f80c",
+      "before": null,
+      "after": {
+        "id": "34758508-201a-4d95-9f20-8ea82141f80c",
+        "code": "1234ab",
+        "name": "word",
+        "start": "2026-12-01",
+        "end": ""
+      },
+      "reason": ""
+    },
+    {
+      "id": "bc61c3c8-12a7-4251-a3b3-fd405adb4be9",
+      "time": "2026-12-01T07:10:01.283Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "90f2cc8f-741f-42ae-bd85-4033a97cb2ff",
+      "before": null,
+      "after": {
+        "id": "90f2cc8f-741f-42ae-bd85-4033a97cb2ff",
+        "number": "24127",
+        "name": "saroj roshantha",
+        "kana": "サロジ　ロシャンタ",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "c64f2e0e-98f2-4a33-93bb-9add42e62009",
+            "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+            "start": "2026-12-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "2f2bde58-0962-49e1-b66a-ce3e2aa7d8f8",
+            "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+            "start": "2026-12-01",
+            "end": ""
+          },
+          {
+            "id": "d4d9d5dd-b936-40b6-8492-ffcec5866337",
+            "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+            "start": "2026-12-01",
+            "end": ""
+          },
+          {
+            "id": "642a5544-9853-4a54-b353-4f445c32c0b2",
+            "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+            "start": "2026-12-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "bbee16ea-d00a-4140-a6a5-e65ec96bdf9e",
+      "time": "2026-12-01T07:10:47.949Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "ddc6d944-b70d-4f1c-ada4-374ec99a5cc1",
+      "before": null,
+      "after": {
+        "id": "ddc6d944-b70d-4f1c-ada4-374ec99a5cc1",
+        "number": "24112",
+        "name": "chathurika",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "c13bfe18-d422-4b68-854d-9f98dadee7c9",
+            "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+            "start": "2026-12-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "d9cb2339-5305-4c8f-9020-144395485429",
+            "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+            "start": "2026-12-01",
+            "end": ""
+          },
+          {
+            "id": "9fc8e120-76bb-42ad-9e6e-c1ab0e8d60c6",
+            "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+            "start": "2026-12-01",
+            "end": ""
+          },
+          {
+            "id": "44d19982-2d22-4ee2-9ac3-66a0cb5d2bc8",
+            "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+            "start": "2026-12-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    },
+    {
+      "id": "be2d945d-a6d2-416c-86d1-51dde317b38c",
+      "time": "2026-12-01T07:11:06.583Z",
+      "userId": "admin",
+      "user": "管理者（確認用）",
+      "type": "マスタ students",
+      "target": "d1ce4fb5-18bd-4aa5-9590-db1521233a26",
+      "before": null,
+      "after": {
+        "id": "d1ce4fb5-18bd-4aa5-9590-db1521233a26",
+        "number": "24111",
+        "name": "tasika",
+        "kana": "",
+        "status": "在籍",
+        "periods": [
+          {
+            "id": "a417d43f-1196-4297-bfdc-e3528708296d",
+            "classId": "44ab795e-f15d-479d-a254-e225fe1d7045",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ],
+        "enrollments": [
+          {
+            "id": "517f838e-6933-4c8c-82cb-b3b9b8f1dc3f",
+            "subjectId": "5b241c84-f56b-453c-94cb-dd43e7879e7f",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "796065f1-0058-45b2-8a49-8414ad869576",
+            "subjectId": "a8981b29-6d93-4c0c-bc6f-b5e5390af26a",
+            "start": "2026-04-01",
+            "end": ""
+          },
+          {
+            "id": "4595a2e1-3e43-4642-af02-badf54d78b4f",
+            "subjectId": "34758508-201a-4d95-9f20-8ea82141f80c",
+            "start": "2026-04-01",
+            "end": ""
+          }
+        ]
+      },
+      "reason": ""
+    }
+  ],
+  "closures": [],
+  "rules": [
+    {
+      "id": "v1",
+      "start": "2000-01-01",
+      "lateEvery": 3
+    }
+  ],
+  "periods": [
+    "AM1",
+    "AM2",
+    "PM1",
+    "PM2"
+  ],
+  "teacherEditOthers": false,
+  "backupDir": "JSONファイルとして保存",
+  "checklist": {}
+}
